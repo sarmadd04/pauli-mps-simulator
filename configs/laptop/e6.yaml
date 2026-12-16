@@ -1,0 +1,6 @@
+trained_qubits: 16
+stages: 3
+qubits: [16, 32, 64]
+seeds: 3
+inputs: 40
+seconds: 60.0

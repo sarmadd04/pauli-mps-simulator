@@ -1,0 +1,6 @@
+qubits: 12
+depths: [6, 10]
+pools: [1, 8, 128]
+seeds: 2
+inputs: 32
+seconds: [0.1, 1.0]

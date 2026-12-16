@@ -1,0 +1,5 @@
+topologies: [ring, varying]
+qubits: [6, 8, 10, 12, 14]
+seeds: 2
+inputs: 16
+seconds: 30.0

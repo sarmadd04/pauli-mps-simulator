@@ -1,0 +1,5 @@
+qubits: [4, 5, 6, 7]
+seeds: 1
+inputs: 8
+seconds: 1.0
+steps: 60

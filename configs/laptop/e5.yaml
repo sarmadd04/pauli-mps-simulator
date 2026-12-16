@@ -1,0 +1,9 @@
+families: [reupload-ring, reupload-varying, zz-map]
+tasks: [digits38, manifold]
+qubits: [8, 10, 12]
+depths: [2, 6, 10]
+convolutional_qubits: [8, 16]
+convolutional_stages: [1, 2, 3]
+seeds: 2
+inputs: 32
+seconds: 10.0

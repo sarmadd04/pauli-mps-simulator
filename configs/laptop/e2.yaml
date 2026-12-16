@@ -1,0 +1,6 @@
+topologies: [ring, varying]
+depths: [6, 10]
+qubits: [12, 16, 20, 24]
+circuits: 4
+levels: 4
+state_levels: 6

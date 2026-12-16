@@ -1,0 +1,8 @@
+qubits: [6]
+depths: [2, 4]
+convolutional_qubits: [8]
+convolutional_stages: [1, 2]
+seeds: 1
+inputs: 20
+steps: 60
+seconds: 1.0

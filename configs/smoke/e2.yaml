@@ -1,0 +1,7 @@
+qubits: [6, 10]
+depths: [4]
+circuits: 2
+levels: 3
+state_levels: 4
+trained_qubits: 6
+steps: 60
