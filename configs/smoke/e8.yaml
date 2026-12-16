@@ -1,0 +1,6 @@
+qubits: 6
+inputs: 4
+steps: 60
+circuits:
+  - {topology: ring, depth: 4, max_bond: 4, cutoff: 0.01}
+  - {topology: varying, depth: 4, max_bond: 4, cutoff: 0.01}
