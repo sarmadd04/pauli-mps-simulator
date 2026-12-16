@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+from functools import partial
+
 import numpy as np
 
 from certified_circuits.circuits import (
@@ -18,14 +20,16 @@ from certified_circuits.circuits import (
 from certified_circuits.models.base import QuantumModel
 
 REPETITIONS = 2
+NARROW = 0.25
 
 
-def with_products(features: FloatArray) -> FloatArray:
-    shifted = np.pi - features
-    return np.concatenate([features, shifted[..., :-1] * shifted[..., 1:]], axis=-1)
+def with_products(features: FloatArray, bandwidth: float = 1.0) -> FloatArray:
+    shifted = bandwidth * (np.pi - features)
+    products = shifted[..., :-1] * shifted[..., 1:]
+    return np.concatenate([bandwidth * features, products], axis=-1)
 
 
-def zz_map(qubits: int, depth: int) -> QuantumModel:
+def zz_map(qubits: int, depth: int, bandwidth: float = 1.0) -> QuantumModel:
     layers: list[tuple[Gate, ...]] = []
     for _ in range(REPETITIONS):
         encode: list[Gate] = [Hadamard(qubit=q) for q in range(qubits)]
@@ -41,8 +45,8 @@ def zz_map(qubits: int, depth: int) -> QuantumModel:
         layers.append(tuple(gates))
     layers.append(tuple(ry(q, trainable(2 * depth * qubits + q)) for q in range(qubits)))
     return QuantumModel(
-        name="zz-map",
+        name="zz-map" if bandwidth == 1.0 else "zz-map-narrow",
         circuit=Circuit(qubits=qubits, layers=tuple(layers)),
         observable=average_z(qubits, [0]),
-        prepare=with_products,
+        prepare=partial(with_products, bandwidth=bandwidth),
     )

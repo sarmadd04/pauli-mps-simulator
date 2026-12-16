@@ -5,9 +5,9 @@ from typing import Literal
 from certified_circuits.models.base import QuantumModel
 from certified_circuits.models.qcnn import qcnn
 from certified_circuits.models.reupload import reupload
-from certified_circuits.models.zz_map import zz_map
+from certified_circuits.models.zz_map import NARROW, zz_map
 
-FamilyName = Literal["reupload-ring", "reupload-varying", "zz-map", "qcnn"]
+FamilyName = Literal["reupload-ring", "reupload-varying", "zz-map", "zz-map-narrow", "qcnn"]
 
 
 def build_model(family: FamilyName, qubits: int, depth: int) -> QuantumModel:
@@ -17,4 +17,6 @@ def build_model(family: FamilyName, qubits: int, depth: int) -> QuantumModel:
         return reupload(qubits, depth, "varying")
     if family == "zz-map":
         return zz_map(qubits, depth)
+    if family == "zz-map-narrow":
+        return zz_map(qubits, depth, NARROW)
     return qcnn(qubits, depth)

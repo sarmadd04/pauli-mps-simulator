@@ -1,4 +1,4 @@
-families: [reupload-ring, reupload-varying, zz-map]
+families: [reupload-ring, reupload-varying, zz-map, zz-map-narrow]
 tasks: [digits38, manifold]
 qubits: [8, 10, 12]
 depths: [2, 6, 10]

@@ -44,7 +44,9 @@ def test_qcnn_parameters_do_not_depend_on_size() -> None:
         qcnn(12)
 
 
-@pytest.mark.parametrize("family", ["reupload-ring", "reupload-varying", "zz-map", "qcnn"])
+@pytest.mark.parametrize(
+    "family", ["reupload-ring", "reupload-varying", "zz-map", "zz-map-narrow", "qcnn"]
+)
 def test_batched_oracle_matches_single_evaluations(family: FamilyName) -> None:
     model = build_model(family, 8, 2)
     rng = np.random.default_rng(0)
