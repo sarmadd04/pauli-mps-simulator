@@ -1,0 +1,33 @@
+[package]
+name = "certified-circuits-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[features]
+faults = []
+
+[dependencies]
+faer = { version = "0.24.4", default-features = false, features = ["std", "linalg"] }
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+
+[dev-dependencies]
+cpu-time = "1.0.0"
+criterion = "0.8.2"
+proptest = "1"
+rand = "0.9"
+rand_chacha = "0.9"
+serde_json = "1"
+
+[[test]]
+name = "negative"
+required-features = ["faults"]
+
+[lints]
+workspace = true
+
+[[bench]]
+name = "engines"
+harness = false
