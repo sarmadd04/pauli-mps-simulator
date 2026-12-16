@@ -159,46 +159,34 @@ class Families(Experiment[FamiliesConfig, FamiliesJob]):
 
     def draw(self, metrics: pl.DataFrame, directory: Path) -> None:
         models = per_model(metrics)
-        pairs = models.select("family", "task").unique(maintain_order=True).rows()
-        columns = 3 if len(pairs) > 4 else 2
-        rows = -(-len(pairs) // columns)
-        figure, axes = panels(rows, columns, 3.7 * columns, 2.9 * rows)
-        for panel, (family, task) in zip(axes, pairs, strict=False):
-            group = models.filter((pl.col("family") == family) & (pl.col("task") == task))
-            for slot, qubits in enumerate(sorted(group["qubits"].unique())):
-                line = (
-                    group.filter(pl.col("qubits") == qubits)
-                    .group_by("depth")
-                    .agg(pl.col("certified_10s", "certified_1s", "test_accuracy").mean())
-                    .sort("depth")
-                )
-                color = SERIES[slot]
-                panel.plot(
-                    line["depth"],
-                    line["certified_10s"],
-                    color=color,
-                    marker="o",
-                    markersize=5,
-                    label=f"{qubits} qubits, certified",
-                )
-                panel.plot(
-                    line["depth"],
-                    line["test_accuracy"],
-                    color=color,
-                    linestyle=(0, (2, 2)),
-                    linewidth=1.4,
-                    label=f"{qubits} qubits, accuracy",
-                )
-            baseline = group["support_vector_machine"].to_numpy().mean()
-            panel.axhline(baseline, color=MUTED, linewidth=1.0)
-            panel.set_ylim(0.0, 1.04)
-            panel.set_title(f"{family} on {task}")
-            panel.set_xlabel("stages" if family == "qcnn" else "depth")
-            panel.set_xticks(sorted(group["depth"].unique()))
-            panel.legend(fontsize=7, loc="lower left")
-        for panel in axes[len(pairs) :]:
-            panel.set_visible(False)
-        axes[0].set_ylabel("fraction of inputs")
+        trained = models.filter(pl.col("family") != "qcnn")
+        trained = trained if len(trained) else models
+        size = max(trained["qubits"].to_list())
+        largest = trained.filter(pl.col("qubits") == size)
+        tasks = largest["task"].unique(maintain_order=True).to_list()
+        families = largest["family"].unique(maintain_order=True).to_list()
+        figure, axes = panels(2, len(tasks), 4.4 * len(tasks), 6.4)
+        for column, task in enumerate(tasks):
+            accuracy, cost = axes[column], axes[column + len(tasks)]
+            here = largest.filter(pl.col("task") == task)
+            for slot, family in enumerate(families):
+                group = here.filter(pl.col("family") == family)
+                style = {"color": SERIES[slot], "marker": "o", "markersize": 6, "label": family}
+                for panel, field in ((accuracy, "test_accuracy"), (cost, "slowest_seconds")):
+                    line = group.group_by("depth").agg(pl.col(field).mean()).sort("depth")
+                    panel.plot(line["depth"], line[field], **style)
+            baseline = here["support_vector_machine"].to_numpy().mean()
+            accuracy.axhline(baseline, color=MUTED, linewidth=1.2, label="support vector machine")
+            accuracy.set_ylim(0.4, 1.02)
+            accuracy.set_title(f"{task}, {size} qubits")
+            cost.set_yscale("log")
+            cost.set_xlabel("depth")
+            for panel in (accuracy, cost):
+                panel.set_xticks(sorted(here["depth"].unique()))
+        axes[0].set_ylabel("test accuracy")
+        axes[len(tasks)].set_ylabel("seconds to certify 95% of inputs")
+        handles, labels = axes[0].get_legend_handles_labels()
+        figure.legend(handles, labels, loc="outside lower center", ncols=3)
         save(figure, models, directory, "e3_families")
 
 
@@ -226,10 +214,12 @@ def per_model(metrics: pl.DataFrame) -> pl.DataFrame:
         "support_vector_machine",
         "random_forest",
     )
+    needed = pl.when(decided).then(pl.col("modeled_seconds")).otherwise(float("inf"))
     return (
         metrics.group_by(KEYS, maintain_order=True)
         .agg(
             *within,
+            needed.quantile(0.95, "higher").alias("slowest_seconds"),
             pl.col("modeled_seconds").median().alias("median_seconds"),
             pl.col("cpu_seconds").median().alias("median_cpu_seconds"),
             *(pl.col(name).first() for name in details),
