@@ -37,6 +37,7 @@ class Budget(BaseModel):
     norm_bound: NormBound = cliques(48)
     free_meeting: bool = True
     cross_terms: bool = True
+    patience: float = 1.0
 
 
 class Settings(BaseModel):

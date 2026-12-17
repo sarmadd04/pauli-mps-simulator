@@ -31,6 +31,7 @@ class AblationConfig(Frozen):
             "absolute sum instead of cliques": Budget(norm_bound="absolute_sum"),
             "meeting layer fixed at the input": Budget(free_meeting=False),
             "no cross terms": Budget(cross_terms=False),
+            "never moving up early": Budget(patience=1e9),
             **{f"clique pool of {pool}": Budget(norm_bound=cliques(pool)) for pool in self.pools},
         }
 

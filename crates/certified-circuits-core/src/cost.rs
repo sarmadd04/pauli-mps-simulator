@@ -68,6 +68,13 @@ impl Meter {
         }
     }
 
+    pub fn capped(self, seconds: f64) -> Self {
+        Self {
+            limit: self.limit.min(self.cost.seconds() + seconds),
+            ..self
+        }
+    }
+
     pub fn exhausted(&self) -> bool {
         self.cost.seconds() >= self.limit
     }

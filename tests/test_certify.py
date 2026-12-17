@@ -103,3 +103,14 @@ def test_non_finite_angles_never_produce_a_label() -> None:
 def test_circuits_survive_a_round_trip_through_json() -> None:
     circuit = reupload(5, 2, "varying").circuit
     assert Circuit.model_validate_json(circuit.model_dump_json()) == circuit
+
+
+@pytest.mark.parametrize("patience", [0.0, 1.0, 1e9])
+def test_patience_changes_the_cost_but_never_the_truth(patience: float) -> None:
+    circuits, observable = ring(6)
+    budget = Budget(goal=half_width(0.05), patience=patience)
+    for circuit, result in zip(
+        circuits, certify_batch(circuits, observable, budget=budget), strict=True
+    ):
+        assert result.half_width <= 0.05
+        assert abs(result.estimate - exact_value(circuit, observable)) <= result.half_width

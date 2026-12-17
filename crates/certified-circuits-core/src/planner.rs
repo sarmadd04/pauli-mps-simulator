@@ -19,6 +19,8 @@ pub const LADDER: [(usize, f64); 6] = [
     (128, 3e-5),
 ];
 
+pub const PATIENCE: f64 = 1.0;
+
 #[derive(Clone, Copy, Debug, Default, PartialEq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum Goal {
@@ -53,6 +55,7 @@ pub struct Budget {
     pub norm_bound: NormBound,
     pub free_meeting: bool,
     pub cross_terms: bool,
+    pub patience: f64,
 }
 
 impl Default for Budget {
@@ -65,6 +68,7 @@ impl Default for Budget {
             norm_bound: NormBound::default(),
             free_meeting: true,
             cross_terms: true,
+            patience: PATIENCE,
         }
     }
 }
@@ -118,7 +122,8 @@ pub fn certify(problem: &Problem, budget: Budget) -> Result<Outcome> {
         cost: Cost::default(),
     };
     let mut meter = Meter::with_limit(budget.seconds);
-    for (max_bond, cutoff) in LADDER {
+    let mut previous = None;
+    for (rung, (max_bond, cutoff)) in LADDER.into_iter().enumerate() {
         if max_bond > budget.max_bond || budget.goal.reached(&outcome) || meter.exhausted() {
             break;
         }
@@ -129,7 +134,19 @@ pub fn certify(problem: &Problem, budget: Budget) -> Result<Outcome> {
             max_terms: budget.max_terms,
             norm_bound: budget.norm_bound,
         };
-        climb(problem, budget, settings, &mut meter, &mut outcome)?;
+        let next = LADDER
+            .get(rung + 1)
+            .map(|&(bond, _)| bond)
+            .filter(|&bond| bond <= budget.max_bond);
+        climb(
+            problem,
+            budget,
+            settings,
+            next,
+            &mut previous,
+            &mut meter,
+            &mut outcome,
+        )?;
     }
     outcome.cost = meter.cost;
     Ok(outcome)
@@ -139,10 +156,13 @@ fn climb(
     problem: &Problem,
     budget: Budget,
     settings: Settings,
+    next_bond: Option<usize>,
+    previous: &mut Option<f64>,
     meter: &mut Meter,
     outcome: &mut Outcome,
 ) -> Result<()> {
     let circuit = &problem.circuit;
+    let before = meter.cost.seconds();
     let Some(states) = StatePass::run(circuit, &problem.initial, settings.max_bond, meter)? else {
         return Ok(());
     };
@@ -151,7 +171,51 @@ fn climb(
     if outcome.absorb(quick, problem.threshold, budget.goal) {
         return Ok(());
     }
+    let spent = meter.cost.seconds() - before;
+    let seen = previous
+        .replace(spent)
+        .map_or(f64::INFINITY, |last| spent / last);
+    let mut stage = match next_bond {
+        Some(bond) => {
+            let growth = sweep_work(circuit.qubits(), bond)
+                / sweep_work(circuit.qubits(), settings.max_bond);
+            meter.capped(budget.patience * spent * growth.min(seen))
+        }
+        None => *meter,
+    };
+    let finished = refine(
+        problem,
+        budget,
+        settings,
+        &states,
+        useful_width,
+        &mut stage,
+        outcome,
+    );
+    meter.cost = stage.cost;
+    finished
+}
 
+fn sweep_work(qubits: usize, max_bond: usize) -> f64 {
+    (1..qubits)
+        .map(|cut| {
+            let full = 1usize << cut.min(qubits - cut).min(62);
+            (full.min(max_bond) as f64).powi(3)
+        })
+        .sum::<f64>()
+        .max(1.0)
+}
+
+fn refine(
+    problem: &Problem,
+    budget: Budget,
+    settings: Settings,
+    states: &StatePass,
+    useful_width: f64,
+    meter: &mut Meter,
+    outcome: &mut Outcome,
+) -> Result<()> {
+    let circuit = &problem.circuit;
     let mut operators = OperatorPass::new(
         circuit,
         &problem.observable,
@@ -169,8 +233,8 @@ fn climb(
         if width >= useful_width {
             continue;
         }
-        let errors = FrameErrors::measure(circuit, &states, operators.entries(), meter)?;
-        let Some(meeting) = meet(problem, &states, boundary, meter)? else {
+        let errors = FrameErrors::measure(circuit, states, operators.entries(), meter)?;
+        let Some(meeting) = meet(problem, states, boundary, meter)? else {
             return Ok(());
         };
         let ledger = open_ledger(operators.entries(), &errors, boundary.layer);
@@ -187,7 +251,7 @@ fn climb(
         problem,
         budget,
         settings,
-        &states,
+        states,
         &operators,
         useful_width,
         meter,

@@ -147,12 +147,21 @@ class Methods(Experiment[MethodsConfig, MethodsJob]):
             for variant in VARIANTS:
                 group = shape.filter(pl.col("variant") == variant)
                 costs = [_cheapest(c, TARGET) for _, c in group.group_by("circuit")]
-                tightest = group.group_by("circuit").agg(pl.col("half_width").min())["half_width"]
+                tightest = (
+                    group.sort("half_width")
+                    .group_by("circuit")
+                    .agg(pl.col("half_width", "cpu_seconds").first())
+                )
                 row[variant] = {
                     "reached": int(np.isfinite(costs).sum()),
                     "of": len(costs),
                     "median_seconds": _finite(float(np.median(costs))),
-                    "tightest_median": round(float(np.median(tightest.to_numpy())), 4),
+                    "tightest_median": round(
+                        float(np.median(tightest["half_width"].to_numpy())), 4
+                    ),
+                    "tightest_seconds": round(
+                        float(np.median(tightest["cpu_seconds"].to_numpy())), 2
+                    ),
                 }
             summary["shapes"].append(row)
         summary["hypothesis_1"] = self._first_hypothesis(metrics)
