@@ -156,9 +156,7 @@ class Methods(Experiment[MethodsConfig, MethodsJob]):
                     "reached": int(np.isfinite(costs).sum()),
                     "of": len(costs),
                     "median_seconds": _finite(float(np.median(costs))),
-                    "tightest_median": round(
-                        float(np.median(tightest["half_width"].to_numpy())), 4
-                    ),
+                    "tightest_median": float(f"{np.median(tightest['half_width'].to_numpy()):.3g}"),
                     "tightest_seconds": round(
                         float(np.median(tightest["cpu_seconds"].to_numpy())), 2
                     ),

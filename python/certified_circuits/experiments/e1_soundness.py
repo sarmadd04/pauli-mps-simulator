@@ -53,11 +53,15 @@ class Soundness(Experiment[SoundnessConfig, Chunk]):
             return pl.DataFrame(list(pool.map(_check, seeds)))
 
     def summarize(self, metrics: pl.DataFrame) -> Summary:
+        allowance = 1e-8
         informative = metrics.filter(pl.col("half_width") > 1e-6)
         return {
             "instances": len(metrics),
             "violations": int(metrics["violated"].sum()),
             "wrong_labels": int(metrics["wrong_label"].sum()),
+            "largest_rounding": float(
+                np.max((metrics["error"] - metrics["half_width"] + allowance).to_numpy())
+            ),
             "closest_call": round(
                 float(np.max((informative["error"] / informative["half_width"]).to_numpy())), 4
             ),

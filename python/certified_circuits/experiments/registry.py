@@ -11,6 +11,7 @@ from certified_circuits.experiments.e5_depth import UsefulDepth
 from certified_circuits.experiments.e6_beyond import Beyond
 from certified_circuits.experiments.e7_ablation import Ablation
 from certified_circuits.experiments.e8_reference import Reference
+from certified_circuits.experiments.e9_bandwidth import Bandwidth
 
 EXPERIMENTS: dict[str, Experiment[Any, Any]] = {
     experiment.name: experiment
@@ -23,5 +24,6 @@ EXPERIMENTS: dict[str, Experiment[Any, Any]] = {
         Beyond(),
         Ablation(),
         Reference(),
+        Bandwidth(),
     )
 }
