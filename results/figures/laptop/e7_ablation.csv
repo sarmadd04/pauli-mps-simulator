@@ -1,0 +1,129 @@
+variant,budget,model,certified,median_half_width
+full method,0.1,reupload-ring_digits38_q12_d6_s0,1.0,0.32864434930860675
+full method,1.0,reupload-ring_digits38_q12_d6_s0,1.0,0.32864434930860675
+absolute sum instead of cliques,0.1,reupload-ring_digits38_q12_d6_s0,1.0,0.3703845148531671
+absolute sum instead of cliques,1.0,reupload-ring_digits38_q12_d6_s0,1.0,0.3703845148531671
+meeting layer fixed at the input,0.1,reupload-ring_digits38_q12_d6_s0,1.0,0.3593625874244018
+meeting layer fixed at the input,1.0,reupload-ring_digits38_q12_d6_s0,1.0,0.3593625874244018
+no cross terms,0.1,reupload-ring_digits38_q12_d6_s0,1.0,0.368522601455905
+no cross terms,1.0,reupload-ring_digits38_q12_d6_s0,1.0,0.368522601455905
+never moving up early,0.1,reupload-ring_digits38_q12_d6_s0,1.0,0.32864434930860675
+never moving up early,1.0,reupload-ring_digits38_q12_d6_s0,1.0,0.32864434930860675
+clique pool of 1,0.1,reupload-ring_digits38_q12_d6_s0,1.0,0.32586182974397154
+clique pool of 1,1.0,reupload-ring_digits38_q12_d6_s0,1.0,0.32586182974397154
+clique pool of 8,0.1,reupload-ring_digits38_q12_d6_s0,1.0,0.32864434930860675
+clique pool of 8,1.0,reupload-ring_digits38_q12_d6_s0,1.0,0.32864434930860675
+clique pool of 128,0.1,reupload-ring_digits38_q12_d6_s0,1.0,0.32864434930860675
+clique pool of 128,1.0,reupload-ring_digits38_q12_d6_s0,1.0,0.32864434930860675
+full method,0.1,reupload-ring_digits38_q12_d10_s0,0.84375,0.44317081827372007
+full method,1.0,reupload-ring_digits38_q12_d10_s0,1.0,0.406993936389091
+absolute sum instead of cliques,0.1,reupload-ring_digits38_q12_d10_s0,0.71875,0.4626570864585221
+absolute sum instead of cliques,1.0,reupload-ring_digits38_q12_d10_s0,1.0,0.3808812283340137
+meeting layer fixed at the input,0.1,reupload-ring_digits38_q12_d10_s0,0.0625,0.8168170996821118
+meeting layer fixed at the input,1.0,reupload-ring_digits38_q12_d10_s0,1.0,0.136552797222177
+no cross terms,0.1,reupload-ring_digits38_q12_d10_s0,0.8125,0.44317081827372007
+no cross terms,1.0,reupload-ring_digits38_q12_d10_s0,1.0,0.3936328259192423
+never moving up early,0.1,reupload-ring_digits38_q12_d10_s0,0.84375,0.44317081827372007
+never moving up early,1.0,reupload-ring_digits38_q12_d10_s0,1.0,0.406993936389091
+clique pool of 1,0.1,reupload-ring_digits38_q12_d10_s0,0.8125,0.45127978614792963
+clique pool of 1,1.0,reupload-ring_digits38_q12_d10_s0,1.0,0.3953568066909915
+clique pool of 8,0.1,reupload-ring_digits38_q12_d10_s0,0.84375,0.44317081827372007
+clique pool of 8,1.0,reupload-ring_digits38_q12_d10_s0,1.0,0.406993936389091
+clique pool of 128,0.1,reupload-ring_digits38_q12_d10_s0,0.84375,0.44317081827372007
+clique pool of 128,1.0,reupload-ring_digits38_q12_d10_s0,1.0,0.406993936389091
+full method,0.1,reupload-varying_digits38_q12_d6_s0,0.8125,0.4271058987243873
+full method,1.0,reupload-varying_digits38_q12_d6_s0,1.0,0.4056618656251008
+absolute sum instead of cliques,0.1,reupload-varying_digits38_q12_d6_s0,0.75,0.4362546262825664
+absolute sum instead of cliques,1.0,reupload-varying_digits38_q12_d6_s0,1.0,0.40395335216962186
+meeting layer fixed at the input,0.1,reupload-varying_digits38_q12_d6_s0,0.40625,0.9668420219243077
+meeting layer fixed at the input,1.0,reupload-varying_digits38_q12_d6_s0,0.8125,0.3853013304469536
+no cross terms,0.1,reupload-varying_digits38_q12_d6_s0,0.8125,0.4250134918715077
+no cross terms,1.0,reupload-varying_digits38_q12_d6_s0,1.0,0.3856901410980772
+never moving up early,0.1,reupload-varying_digits38_q12_d6_s0,0.8125,0.4271058987243873
+never moving up early,1.0,reupload-varying_digits38_q12_d6_s0,1.0,0.4056618656251008
+clique pool of 1,0.1,reupload-varying_digits38_q12_d6_s0,0.78125,0.4344135825840811
+clique pool of 1,1.0,reupload-varying_digits38_q12_d6_s0,1.0,0.3966883563461675
+clique pool of 8,0.1,reupload-varying_digits38_q12_d6_s0,0.8125,0.42106449250168676
+clique pool of 8,1.0,reupload-varying_digits38_q12_d6_s0,1.0,0.39907807373658044
+clique pool of 128,0.1,reupload-varying_digits38_q12_d6_s0,0.8125,0.4271058987243873
+clique pool of 128,1.0,reupload-varying_digits38_q12_d6_s0,1.0,0.4056618656251008
+full method,0.1,reupload-varying_digits38_q12_d10_s0,0.0,1.0
+full method,1.0,reupload-varying_digits38_q12_d10_s0,0.875,0.39951714850777775
+absolute sum instead of cliques,0.1,reupload-varying_digits38_q12_d10_s0,0.0,1.0
+absolute sum instead of cliques,1.0,reupload-varying_digits38_q12_d10_s0,0.6875,0.44447438882529455
+meeting layer fixed at the input,0.1,reupload-varying_digits38_q12_d10_s0,0.0,1.0
+meeting layer fixed at the input,1.0,reupload-varying_digits38_q12_d10_s0,0.0,1.0
+no cross terms,0.1,reupload-varying_digits38_q12_d10_s0,0.0,1.0
+no cross terms,1.0,reupload-varying_digits38_q12_d10_s0,0.28125,1.0
+never moving up early,0.1,reupload-varying_digits38_q12_d10_s0,0.0,1.0
+never moving up early,1.0,reupload-varying_digits38_q12_d10_s0,0.875,0.39951714850777775
+clique pool of 1,0.1,reupload-varying_digits38_q12_d10_s0,0.0,1.0
+clique pool of 1,1.0,reupload-varying_digits38_q12_d10_s0,0.84375,0.4079332102923371
+clique pool of 8,0.1,reupload-varying_digits38_q12_d10_s0,0.0,1.0
+clique pool of 8,1.0,reupload-varying_digits38_q12_d10_s0,0.875,0.41297360972813624
+clique pool of 128,0.1,reupload-varying_digits38_q12_d10_s0,0.0,1.0
+clique pool of 128,1.0,reupload-varying_digits38_q12_d10_s0,0.875,0.3995139860055737
+full method,0.1,reupload-ring_digits38_q12_d6_s1,0.96875,0.3844721856216238
+full method,1.0,reupload-ring_digits38_q12_d6_s1,1.0,0.3844721856216238
+absolute sum instead of cliques,0.1,reupload-ring_digits38_q12_d6_s1,0.96875,0.4198875013449017
+absolute sum instead of cliques,1.0,reupload-ring_digits38_q12_d6_s1,1.0,0.4198875013449017
+meeting layer fixed at the input,0.1,reupload-ring_digits38_q12_d6_s1,0.875,0.22261528948312906
+meeting layer fixed at the input,1.0,reupload-ring_digits38_q12_d6_s1,1.0,0.1903517735696081
+no cross terms,0.1,reupload-ring_digits38_q12_d6_s1,0.96875,0.3519382439034564
+no cross terms,1.0,reupload-ring_digits38_q12_d6_s1,1.0,0.3519382439034564
+never moving up early,0.1,reupload-ring_digits38_q12_d6_s1,0.96875,0.3844721856216238
+never moving up early,1.0,reupload-ring_digits38_q12_d6_s1,1.0,0.3844721856216238
+clique pool of 1,0.1,reupload-ring_digits38_q12_d6_s1,0.96875,0.38909038125634643
+clique pool of 1,1.0,reupload-ring_digits38_q12_d6_s1,1.0,0.38909038125634643
+clique pool of 8,0.1,reupload-ring_digits38_q12_d6_s1,0.96875,0.38448564490720305
+clique pool of 8,1.0,reupload-ring_digits38_q12_d6_s1,1.0,0.38448564490720305
+clique pool of 128,0.1,reupload-ring_digits38_q12_d6_s1,0.96875,0.3844721856216238
+clique pool of 128,1.0,reupload-ring_digits38_q12_d6_s1,1.0,0.3844721856216238
+full method,0.1,reupload-ring_digits38_q12_d10_s1,0.9375,0.39217928334906593
+full method,1.0,reupload-ring_digits38_q12_d10_s1,1.0,0.3831571687228741
+absolute sum instead of cliques,0.1,reupload-ring_digits38_q12_d10_s1,0.9375,0.39717132578557957
+absolute sum instead of cliques,1.0,reupload-ring_digits38_q12_d10_s1,1.0,0.39289118033071135
+meeting layer fixed at the input,0.1,reupload-ring_digits38_q12_d10_s1,0.1875,0.8480988802729094
+meeting layer fixed at the input,1.0,reupload-ring_digits38_q12_d10_s1,1.0,0.16072884309742352
+no cross terms,0.1,reupload-ring_digits38_q12_d10_s1,0.90625,0.39217928334906593
+no cross terms,1.0,reupload-ring_digits38_q12_d10_s1,1.0,0.3759749508816247
+never moving up early,0.1,reupload-ring_digits38_q12_d10_s1,0.9375,0.39217928334906593
+never moving up early,1.0,reupload-ring_digits38_q12_d10_s1,1.0,0.3831571687228741
+clique pool of 1,0.1,reupload-ring_digits38_q12_d10_s1,0.9375,0.39283161314339665
+clique pool of 1,1.0,reupload-ring_digits38_q12_d10_s1,1.0,0.38427953732378295
+clique pool of 8,0.1,reupload-ring_digits38_q12_d10_s1,0.9375,0.39217928334906593
+clique pool of 8,1.0,reupload-ring_digits38_q12_d10_s1,1.0,0.3831571687228741
+clique pool of 128,0.1,reupload-ring_digits38_q12_d10_s1,0.9375,0.39217928334906593
+clique pool of 128,1.0,reupload-ring_digits38_q12_d10_s1,1.0,0.3831571687228741
+full method,0.1,reupload-varying_digits38_q12_d6_s1,1.0,0.3096847319192108
+full method,1.0,reupload-varying_digits38_q12_d6_s1,1.0,0.3096847319192108
+absolute sum instead of cliques,0.1,reupload-varying_digits38_q12_d6_s1,1.0,0.3053248006387882
+absolute sum instead of cliques,1.0,reupload-varying_digits38_q12_d6_s1,1.0,0.3053248006387882
+meeting layer fixed at the input,0.1,reupload-varying_digits38_q12_d6_s1,0.9375,0.06961578131830753
+meeting layer fixed at the input,1.0,reupload-varying_digits38_q12_d6_s1,0.96875,0.06707890362211111
+no cross terms,0.1,reupload-varying_digits38_q12_d6_s1,1.0,0.29669881174658297
+no cross terms,1.0,reupload-varying_digits38_q12_d6_s1,1.0,0.29669881174658297
+never moving up early,0.1,reupload-varying_digits38_q12_d6_s1,1.0,0.3096847319192108
+never moving up early,1.0,reupload-varying_digits38_q12_d6_s1,1.0,0.3096847319192108
+clique pool of 1,0.1,reupload-varying_digits38_q12_d6_s1,1.0,0.3145339779618501
+clique pool of 1,1.0,reupload-varying_digits38_q12_d6_s1,1.0,0.3145339779618501
+clique pool of 8,0.1,reupload-varying_digits38_q12_d6_s1,1.0,0.3096847319192108
+clique pool of 8,1.0,reupload-varying_digits38_q12_d6_s1,1.0,0.3096847319192108
+clique pool of 128,0.1,reupload-varying_digits38_q12_d6_s1,1.0,0.3096847319192108
+clique pool of 128,1.0,reupload-varying_digits38_q12_d6_s1,1.0,0.3096847319192108
+full method,0.1,reupload-varying_digits38_q12_d10_s1,0.0,1.0
+full method,1.0,reupload-varying_digits38_q12_d10_s1,0.125,1.0
+absolute sum instead of cliques,0.1,reupload-varying_digits38_q12_d10_s1,0.0,1.0
+absolute sum instead of cliques,1.0,reupload-varying_digits38_q12_d10_s1,0.09375,1.0
+meeting layer fixed at the input,0.1,reupload-varying_digits38_q12_d10_s1,0.0,1.0
+meeting layer fixed at the input,1.0,reupload-varying_digits38_q12_d10_s1,0.03125,1.0
+no cross terms,0.1,reupload-varying_digits38_q12_d10_s1,0.0,1.0
+no cross terms,1.0,reupload-varying_digits38_q12_d10_s1,0.09375,1.0
+never moving up early,0.1,reupload-varying_digits38_q12_d10_s1,0.0,1.0
+never moving up early,1.0,reupload-varying_digits38_q12_d10_s1,0.125,1.0
+clique pool of 1,0.1,reupload-varying_digits38_q12_d10_s1,0.0,1.0
+clique pool of 1,1.0,reupload-varying_digits38_q12_d10_s1,0.09375,1.0
+clique pool of 8,0.1,reupload-varying_digits38_q12_d10_s1,0.0,1.0
+clique pool of 8,1.0,reupload-varying_digits38_q12_d10_s1,0.125,1.0
+clique pool of 128,0.1,reupload-varying_digits38_q12_d10_s1,0.0,1.0
+clique pool of 128,1.0,reupload-varying_digits38_q12_d10_s1,0.125,1.0

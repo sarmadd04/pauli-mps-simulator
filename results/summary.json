@@ -1,0 +1,2446 @@
+{
+  "smoke": {
+    "E1": {
+      "instances": 400,
+      "violations": 0,
+      "wrong_labels": 0,
+      "closest_call": 0.9637
+    },
+    "E2": {
+      "shapes": [
+        {
+          "topology": "ring",
+          "depth": 4,
+          "qubits": 6,
+          "state_only": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.001,
+            "tightest_median": 0.0
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 2,
+            "median_seconds": null,
+            "tightest_median": 0.3442
+          },
+          "meet_in_the_middle": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.001,
+            "tightest_median": 0.0
+          },
+          "product": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.002,
+            "tightest_median": 0.0
+          },
+          "absolute_sum": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.001,
+            "tightest_median": 0.0
+          }
+        },
+        {
+          "topology": "ring",
+          "depth": 4,
+          "qubits": 10,
+          "state_only": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.006,
+            "tightest_median": 0.0
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 2,
+            "median_seconds": null,
+            "tightest_median": 0.6703
+          },
+          "meet_in_the_middle": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.008,
+            "tightest_median": 0.0033
+          },
+          "product": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.004,
+            "tightest_median": 0.0
+          },
+          "absolute_sum": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.01,
+            "tightest_median": 0.0
+          }
+        },
+        {
+          "topology": "varying",
+          "depth": 4,
+          "qubits": 6,
+          "state_only": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.001,
+            "tightest_median": 0.0
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 2,
+            "median_seconds": null,
+            "tightest_median": 0.589
+          },
+          "meet_in_the_middle": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.002,
+            "tightest_median": 0.0
+          },
+          "product": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.005,
+            "tightest_median": 0.0
+          },
+          "absolute_sum": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.005,
+            "tightest_median": 0.0
+          }
+        },
+        {
+          "topology": "varying",
+          "depth": 4,
+          "qubits": 10,
+          "state_only": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.022,
+            "tightest_median": 0.0
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 2,
+            "median_seconds": null,
+            "tightest_median": 5.3363
+          },
+          "meet_in_the_middle": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.054,
+            "tightest_median": 0.0273
+          },
+          "product": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.022,
+            "tightest_median": 0.0002
+          },
+          "absolute_sum": {
+            "reached": 2,
+            "of": 2,
+            "median_seconds": 0.016,
+            "tightest_median": 0.0002
+          }
+        }
+      ],
+      "hypothesis_1": {
+        "both_reached": 0,
+        "product_only": 0,
+        "neither": 0,
+        "speedup": null
+      },
+      "median_slack": 240.7
+    },
+    "E3": {
+      "models": 14,
+      "inputs": 280,
+      "violations": 0,
+      "families": {
+        "qcnn": {
+          "certified_1s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 2
+          },
+          "certified_10s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 2
+          },
+          "test_accuracy": {
+            "estimate": 0.9625,
+            "low": 0.95,
+            "high": 0.975,
+            "units": 2
+          },
+          "deepest": {
+            "qubits": 8,
+            "depth": 2,
+            "certified_1s": 1.0,
+            "certified_10s": 1.0,
+            "models": 1
+          }
+        },
+        "reupload-ring": {
+          "certified_1s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 4
+          },
+          "certified_10s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 4
+          },
+          "test_accuracy": {
+            "estimate": 0.8198,
+            "low": 0.76,
+            "high": 0.8796,
+            "units": 4
+          },
+          "deepest": {
+            "qubits": 6,
+            "depth": 4,
+            "certified_1s": 1.0,
+            "certified_10s": 1.0,
+            "models": 2
+          }
+        },
+        "reupload-varying": {
+          "certified_1s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 4
+          },
+          "certified_10s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 4
+          },
+          "test_accuracy": {
+            "estimate": 0.8363,
+            "low": 0.7883,
+            "high": 0.8843,
+            "units": 4
+          },
+          "deepest": {
+            "qubits": 6,
+            "depth": 4,
+            "certified_1s": 1.0,
+            "certified_10s": 1.0,
+            "models": 2
+          }
+        },
+        "zz-map": {
+          "certified_1s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 4
+          },
+          "certified_10s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 4
+          },
+          "test_accuracy": {
+            "estimate": 0.5227,
+            "low": 0.4908,
+            "high": 0.55,
+            "units": 4
+          },
+          "deepest": {
+            "qubits": 6,
+            "depth": 4,
+            "certified_1s": 1.0,
+            "certified_10s": 1.0,
+            "models": 2
+          }
+        }
+      },
+      "surrogate_agreement": {
+        "estimate": 0.8463,
+        "low": 0.7283,
+        "high": 0.9577,
+        "units": 12
+      },
+      "baselines": [
+        {
+          "task": "cluster",
+          "qubits": 8,
+          "best_quantum": 0.975,
+          "logistic_regression": 1.0,
+          "support_vector_machine": 1.0,
+          "random_forest": 1.0
+        },
+        {
+          "task": "digits38",
+          "qubits": 6,
+          "best_quantum": 0.8981,
+          "logistic_regression": 0.9815,
+          "support_vector_machine": 0.9815,
+          "random_forest": 0.9444
+        },
+        {
+          "task": "manifold",
+          "qubits": 6,
+          "best_quantum": 0.8033,
+          "logistic_regression": 0.9,
+          "support_vector_machine": 0.89,
+          "random_forest": 0.83
+        }
+      ]
+    },
+    "E4": {
+      "fits": [
+        {
+          "topology": "ring",
+          "goal": "half_width",
+          "weights": "random",
+          "median_cost": {
+            "4": 0.0,
+            "5": 0.0,
+            "6": 0.0018,
+            "7": 0.0038
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "exponential_rate": {
+              "estimate": 2.201,
+              "low": 2.201,
+              "high": 2.201
+            },
+            "polynomial_degree": {
+              "estimate": 11.757,
+              "low": 11.757,
+              "high": 11.757
+            },
+            "aic_difference": -0.22,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "ring",
+          "goal": "half_width",
+          "weights": "trained",
+          "median_cost": {
+            "4": 0.0,
+            "5": 0.0,
+            "6": 0.0006,
+            "7": 0.0012
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "exponential_rate": {
+              "estimate": 1.759,
+              "low": 1.759,
+              "high": 1.759
+            },
+            "polynomial_degree": {
+              "estimate": 9.416,
+              "low": 9.416,
+              "high": 9.416
+            },
+            "aic_difference": -0.02,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "ring",
+          "goal": "label",
+          "weights": "random",
+          "median_cost": {
+            "4": 0.0,
+            "5": 0.0,
+            "6": 0.0018,
+            "7": 0.0038
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "exponential_rate": {
+              "estimate": 2.201,
+              "low": 2.201,
+              "high": 2.201
+            },
+            "polynomial_degree": {
+              "estimate": 11.757,
+              "low": 11.757,
+              "high": 11.757
+            },
+            "aic_difference": -0.22,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "ring",
+          "goal": "label",
+          "weights": "trained",
+          "median_cost": {
+            "4": 0.0,
+            "5": 0.0,
+            "6": 0.0001,
+            "7": 0.0012
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "exponential_rate": {
+              "estimate": 1.606,
+              "low": 1.606,
+              "high": 1.606
+            },
+            "polynomial_degree": {
+              "estimate": 8.471,
+              "low": 8.471,
+              "high": 8.471
+            },
+            "aic_difference": -3.64,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "varying",
+          "goal": "half_width",
+          "weights": "random",
+          "median_cost": {
+            "4": 0.0,
+            "5": 0.0,
+            "6": 0.0019,
+            "7": 0.0042
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "exponential_rate": {
+              "estimate": 2.245,
+              "low": 2.245,
+              "high": 2.245
+            },
+            "polynomial_degree": {
+              "estimate": 11.99,
+              "low": 11.99,
+              "high": 11.99
+            },
+            "aic_difference": -0.25,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "varying",
+          "goal": "half_width",
+          "weights": "trained",
+          "median_cost": {
+            "4": 0.0,
+            "5": 0.0,
+            "6": 0.0014,
+            "7": 0.0021
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "exponential_rate": {
+              "estimate": 2.007,
+              "low": 2.007,
+              "high": 2.007
+            },
+            "polynomial_degree": {
+              "estimate": 10.756,
+              "low": 10.756,
+              "high": 10.756
+            },
+            "aic_difference": 0.08,
+            "preferred": "polynomial"
+          }
+        },
+        {
+          "topology": "varying",
+          "goal": "label",
+          "weights": "random",
+          "median_cost": {
+            "4": 0.0,
+            "5": 0.0,
+            "6": 0.0019,
+            "7": 0.0042
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "exponential_rate": {
+              "estimate": 2.245,
+              "low": 2.245,
+              "high": 2.245
+            },
+            "polynomial_degree": {
+              "estimate": 11.99,
+              "low": 11.99,
+              "high": 11.99
+            },
+            "aic_difference": -0.25,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "varying",
+          "goal": "label",
+          "weights": "trained",
+          "median_cost": {
+            "4": 0.0,
+            "5": 0.0,
+            "6": 0.001,
+            "7": 0.0018
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "exponential_rate": {
+              "estimate": 1.932,
+              "low": 1.932,
+              "high": 1.932
+            },
+            "polynomial_degree": {
+              "estimate": 10.338,
+              "low": 10.338,
+              "high": 10.338
+            },
+            "aic_difference": -0.05,
+            "preferred": "exponential"
+          }
+        }
+      ]
+    },
+    "E5": {
+      "shapes": [
+        {
+          "family": "qcnn",
+          "task": "cluster",
+          "qubits": 8,
+          "accuracy_plateaus_at": 2,
+          "certified_until": 2,
+          "deepest_tried": 2,
+          "supported": true
+        },
+        {
+          "family": "reupload-ring",
+          "task": "digits38",
+          "qubits": 6,
+          "accuracy_plateaus_at": 4,
+          "certified_until": 4,
+          "deepest_tried": 4,
+          "supported": true
+        },
+        {
+          "family": "reupload-ring",
+          "task": "manifold",
+          "qubits": 6,
+          "accuracy_plateaus_at": 4,
+          "certified_until": 4,
+          "deepest_tried": 4,
+          "supported": true
+        },
+        {
+          "family": "reupload-varying",
+          "task": "digits38",
+          "qubits": 6,
+          "accuracy_plateaus_at": 2,
+          "certified_until": 4,
+          "deepest_tried": 4,
+          "supported": true
+        },
+        {
+          "family": "reupload-varying",
+          "task": "manifold",
+          "qubits": 6,
+          "accuracy_plateaus_at": 2,
+          "certified_until": 4,
+          "deepest_tried": 4,
+          "supported": true
+        },
+        {
+          "family": "zz-map",
+          "task": "digits38",
+          "qubits": 6,
+          "accuracy_plateaus_at": 4,
+          "certified_until": 4,
+          "deepest_tried": 4,
+          "supported": true
+        },
+        {
+          "family": "zz-map",
+          "task": "manifold",
+          "qubits": 6,
+          "accuracy_plateaus_at": 2,
+          "certified_until": 4,
+          "deepest_tried": 4,
+          "supported": true
+        }
+      ],
+      "supported": 7,
+      "total": 7,
+      "margin_cost_rank_correlation": -0.252
+    },
+    "E6": {
+      "8": {
+        "inputs": 10,
+        "certified": 10,
+        "certified_fraction": 1.0,
+        "correct_among_certified": 1.0,
+        "cpu_seconds": {
+          "estimate": 0.0023,
+          "low": 0.0022,
+          "high": 0.0026,
+          "units": 10
+        }
+      },
+      "16": {
+        "inputs": 10,
+        "certified": 10,
+        "certified_fraction": 1.0,
+        "correct_among_certified": 1.0,
+        "cpu_seconds": {
+          "estimate": 0.0266,
+          "low": 0.0223,
+          "high": 0.03,
+          "units": 10
+        }
+      }
+    },
+    "E7": {
+      "0.01s": {
+        "full method": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        },
+        "absolute sum instead of cliques": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        },
+        "meeting layer fixed at the input": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        },
+        "no cross terms": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        },
+        "clique pool of 1": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        },
+        "clique pool of 8": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        }
+      },
+      "0.1s": {
+        "full method": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        },
+        "absolute sum instead of cliques": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        },
+        "meeting layer fixed at the input": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        },
+        "no cross terms": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        },
+        "clique pool of 1": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        },
+        "clique pool of 8": {
+          "certified": 1.0,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 2
+          }
+        }
+      }
+    }
+  },
+  "laptop": {
+    "E1": {
+      "instances": 20000,
+      "violations": 0,
+      "wrong_labels": 0,
+      "largest_rounding": 1.0668122922969073e-13,
+      "closest_call": 1.0
+    },
+    "E8": {
+      "violations": 0,
+      "ring, 12 qubits, 10 layers": {
+        "methods": {
+          "state_only": {
+            "mean_half_width": 0.2129,
+            "certified": 0.9062,
+            "median_seconds": 0.0499
+          },
+          "operator_only": {
+            "mean_half_width": 9.5593,
+            "certified": 0.0,
+            "median_seconds": 0.0383
+          },
+          "meet_in_the_middle": {
+            "mean_half_width": 0.0644,
+            "certified": 0.9688,
+            "median_seconds": 0.0866
+          },
+          "product": {
+            "mean_half_width": 0.0119,
+            "certified": 1.0,
+            "median_seconds": 0.7541
+          }
+        },
+        "times_tighter_than_one_end": {
+          "estimate": 18.7973,
+          "low": 15.9908,
+          "high": 25.0709,
+          "units": 32
+        }
+      },
+      "varying, 12 qubits, 6 layers": {
+        "methods": {
+          "state_only": {
+            "mean_half_width": 0.389,
+            "certified": 0.8125,
+            "median_seconds": 0.1008
+          },
+          "operator_only": {
+            "mean_half_width": 14.572,
+            "certified": 0.0,
+            "median_seconds": 0.0327
+          },
+          "meet_in_the_middle": {
+            "mean_half_width": 0.1023,
+            "certified": 0.9062,
+            "median_seconds": 0.1551
+          },
+          "product": {
+            "mean_half_width": 0.0056,
+            "certified": 1.0,
+            "median_seconds": 0.3846
+          }
+        },
+        "times_tighter_than_one_end": {
+          "estimate": 76.8185,
+          "low": 66.5565,
+          "high": 86.1653,
+          "units": 32
+        }
+      }
+    },
+    "E6": {
+      "16": {
+        "inputs": 120,
+        "certified": 120,
+        "certified_fraction": 1.0,
+        "correct_among_certified": 0.975,
+        "cpu_seconds": {
+          "estimate": 0.0867,
+          "low": 0.0575,
+          "high": 0.1163,
+          "units": 120
+        }
+      },
+      "32": {
+        "inputs": 120,
+        "certified": 120,
+        "certified_fraction": 1.0,
+        "correct_among_certified": 0.975,
+        "cpu_seconds": {
+          "estimate": 0.3063,
+          "low": 0.2753,
+          "high": 0.3734,
+          "units": 120
+        }
+      },
+      "64": {
+        "inputs": 120,
+        "certified": 114,
+        "certified_fraction": 0.95,
+        "correct_among_certified": 1.0,
+        "cpu_seconds": {
+          "estimate": 2.3814,
+          "low": 2.078,
+          "high": 2.4864,
+          "units": 120
+        }
+      }
+    },
+    "E3": {
+      "models": 156,
+      "inputs": 4992,
+      "violations": 0,
+      "families": {
+        "qcnn": {
+          "certified_1s": {
+            "estimate": 0.9974,
+            "low": 0.9922,
+            "high": 1.0,
+            "units": 12
+          },
+          "certified_10s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 12
+          },
+          "test_accuracy": {
+            "estimate": 0.9729,
+            "low": 0.9604,
+            "high": 0.9833,
+            "units": 12
+          },
+          "deepest": {
+            "qubits": 16,
+            "depth": 3,
+            "certified_1s": 0.9844,
+            "certified_10s": 1.0,
+            "models": 2
+          }
+        },
+        "reupload-ring": {
+          "certified_1s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 36
+          },
+          "certified_10s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 36
+          },
+          "test_accuracy": {
+            "estimate": 0.873,
+            "low": 0.841,
+            "high": 0.9008,
+            "units": 36
+          },
+          "deepest": {
+            "qubits": 12,
+            "depth": 10,
+            "certified_1s": 1.0,
+            "certified_10s": 1.0,
+            "models": 4
+          }
+        },
+        "reupload-varying": {
+          "certified_1s": {
+            "estimate": 0.9705,
+            "low": 0.9184,
+            "high": 1.0,
+            "units": 36
+          },
+          "certified_10s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 36
+          },
+          "test_accuracy": {
+            "estimate": 0.8727,
+            "low": 0.8472,
+            "high": 0.8923,
+            "units": 36
+          },
+          "deepest": {
+            "qubits": 12,
+            "depth": 10,
+            "certified_1s": 0.7344,
+            "certified_10s": 1.0,
+            "models": 4
+          }
+        },
+        "zz-map": {
+          "certified_1s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 36
+          },
+          "certified_10s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 36
+          },
+          "test_accuracy": {
+            "estimate": 0.5198,
+            "low": 0.5102,
+            "high": 0.5304,
+            "units": 36
+          },
+          "deepest": {
+            "qubits": 12,
+            "depth": 10,
+            "certified_1s": 1.0,
+            "certified_10s": 1.0,
+            "models": 4
+          }
+        },
+        "zz-map-narrow": {
+          "certified_1s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 36
+          },
+          "certified_10s": {
+            "estimate": 1.0,
+            "low": 1.0,
+            "high": 1.0,
+            "units": 36
+          },
+          "test_accuracy": {
+            "estimate": 0.837,
+            "low": 0.8185,
+            "high": 0.8541,
+            "units": 36
+          },
+          "deepest": {
+            "qubits": 12,
+            "depth": 10,
+            "certified_1s": 1.0,
+            "certified_10s": 1.0,
+            "models": 4
+          }
+        }
+      },
+      "surrogate_agreement": {
+        "estimate": 0.8609,
+        "low": 0.8286,
+        "high": 0.8913,
+        "units": 144
+      },
+      "baselines": [
+        {
+          "task": "cluster",
+          "qubits": 8,
+          "best_quantum": 1.0,
+          "logistic_regression": 1.0,
+          "support_vector_machine": 1.0,
+          "random_forest": 1.0
+        },
+        {
+          "task": "cluster",
+          "qubits": 16,
+          "best_quantum": 1.0,
+          "logistic_regression": 1.0,
+          "support_vector_machine": 1.0,
+          "random_forest": 1.0
+        },
+        {
+          "task": "digits38",
+          "qubits": 8,
+          "best_quantum": 0.963,
+          "logistic_regression": 0.9815,
+          "support_vector_machine": 0.963,
+          "random_forest": 0.9537
+        },
+        {
+          "task": "digits38",
+          "qubits": 10,
+          "best_quantum": 0.963,
+          "logistic_regression": 0.9815,
+          "support_vector_machine": 0.9815,
+          "random_forest": 0.9074
+        },
+        {
+          "task": "digits38",
+          "qubits": 12,
+          "best_quantum": 0.9815,
+          "logistic_regression": 0.9907,
+          "support_vector_machine": 0.9907,
+          "random_forest": 0.9167
+        },
+        {
+          "task": "manifold",
+          "qubits": 8,
+          "best_quantum": 0.8867,
+          "logistic_regression": 0.9,
+          "support_vector_machine": 0.8833,
+          "random_forest": 0.8567
+        },
+        {
+          "task": "manifold",
+          "qubits": 10,
+          "best_quantum": 0.9,
+          "logistic_regression": 0.8967,
+          "support_vector_machine": 0.8967,
+          "random_forest": 0.9033
+        },
+        {
+          "task": "manifold",
+          "qubits": 12,
+          "best_quantum": 0.9033,
+          "logistic_regression": 0.9367,
+          "support_vector_machine": 0.9333,
+          "random_forest": 0.9133
+        }
+      ]
+    },
+    "E5": {
+      "shapes": [
+        {
+          "family": "qcnn",
+          "task": "cluster",
+          "qubits": 8,
+          "accuracy_plateaus_at": 2,
+          "certified_until": 3,
+          "deepest_tried": 3,
+          "supported": true
+        },
+        {
+          "family": "qcnn",
+          "task": "cluster",
+          "qubits": 16,
+          "accuracy_plateaus_at": 2,
+          "certified_until": 3,
+          "deepest_tried": 3,
+          "supported": true
+        },
+        {
+          "family": "reupload-ring",
+          "task": "digits38",
+          "qubits": 8,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "reupload-ring",
+          "task": "digits38",
+          "qubits": 10,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "reupload-ring",
+          "task": "digits38",
+          "qubits": 12,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "reupload-ring",
+          "task": "manifold",
+          "qubits": 8,
+          "accuracy_plateaus_at": 10,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "reupload-ring",
+          "task": "manifold",
+          "qubits": 10,
+          "accuracy_plateaus_at": 10,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "reupload-ring",
+          "task": "manifold",
+          "qubits": 12,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "reupload-varying",
+          "task": "digits38",
+          "qubits": 8,
+          "accuracy_plateaus_at": 10,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "reupload-varying",
+          "task": "digits38",
+          "qubits": 10,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "reupload-varying",
+          "task": "digits38",
+          "qubits": 12,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "reupload-varying",
+          "task": "manifold",
+          "qubits": 8,
+          "accuracy_plateaus_at": 10,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "reupload-varying",
+          "task": "manifold",
+          "qubits": 10,
+          "accuracy_plateaus_at": 10,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "reupload-varying",
+          "task": "manifold",
+          "qubits": 12,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map",
+          "task": "digits38",
+          "qubits": 8,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map",
+          "task": "digits38",
+          "qubits": 10,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map",
+          "task": "digits38",
+          "qubits": 12,
+          "accuracy_plateaus_at": 2,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map",
+          "task": "manifold",
+          "qubits": 8,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map",
+          "task": "manifold",
+          "qubits": 10,
+          "accuracy_plateaus_at": 10,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map",
+          "task": "manifold",
+          "qubits": 12,
+          "accuracy_plateaus_at": 2,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map-narrow",
+          "task": "digits38",
+          "qubits": 8,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map-narrow",
+          "task": "digits38",
+          "qubits": 10,
+          "accuracy_plateaus_at": 10,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map-narrow",
+          "task": "digits38",
+          "qubits": 12,
+          "accuracy_plateaus_at": 10,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map-narrow",
+          "task": "manifold",
+          "qubits": 8,
+          "accuracy_plateaus_at": 10,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map-narrow",
+          "task": "manifold",
+          "qubits": 10,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        },
+        {
+          "family": "zz-map-narrow",
+          "task": "manifold",
+          "qubits": 12,
+          "accuracy_plateaus_at": 6,
+          "certified_until": 10,
+          "deepest_tried": 10,
+          "supported": true
+        }
+      ],
+      "supported": 26,
+      "total": 26,
+      "margin_cost_rank_correlation": -0.073
+    },
+    "E7": {
+      "0.1s": {
+        "full method": {
+          "certified": 0.6953,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "absolute sum instead of cliques": {
+          "certified": 0.6719,
+          "change": {
+            "estimate": -0.0234,
+            "low": -0.0547,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "meeting layer fixed at the input": {
+          "certified": 0.4336,
+          "change": {
+            "estimate": -0.2617,
+            "low": -0.4922,
+            "high": -0.0664,
+            "units": 8
+          }
+        },
+        "no cross terms": {
+          "certified": 0.6875,
+          "change": {
+            "estimate": -0.0078,
+            "low": -0.0195,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "never moving up early": {
+          "certified": 0.6953,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "clique pool of 1": {
+          "certified": 0.6875,
+          "change": {
+            "estimate": -0.0078,
+            "low": -0.0156,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "clique pool of 8": {
+          "certified": 0.6953,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "clique pool of 128": {
+          "certified": 0.6953,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 8
+          }
+        }
+      },
+      "1s": {
+        "full method": {
+          "certified": 0.875,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "absolute sum instead of cliques": {
+          "certified": 0.8477,
+          "change": {
+            "estimate": -0.0273,
+            "low": -0.0742,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "meeting layer fixed at the input": {
+          "certified": 0.7266,
+          "change": {
+            "estimate": -0.1484,
+            "low": -0.375,
+            "high": -0.0117,
+            "units": 8
+          }
+        },
+        "no cross terms": {
+          "certified": 0.7969,
+          "change": {
+            "estimate": -0.0781,
+            "low": -0.2266,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "never moving up early": {
+          "certified": 0.875,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "clique pool of 1": {
+          "certified": 0.8672,
+          "change": {
+            "estimate": -0.0078,
+            "low": -0.0156,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "clique pool of 8": {
+          "certified": 0.875,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 8
+          }
+        },
+        "clique pool of 128": {
+          "certified": 0.875,
+          "change": {
+            "estimate": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "units": 8
+          }
+        }
+      }
+    },
+    "E4": {
+      "fits": [
+        {
+          "topology": "ring",
+          "goal": "half_width",
+          "weights": "random",
+          "median_cost": {
+            "6": 0.0131,
+            "8": 0.0497,
+            "10": 0.1852,
+            "12": 1.4222,
+            "14": 12.8297
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              6,
+              8,
+              10,
+              12,
+              14
+            ],
+            "exponential_rate": {
+              "estimate": 0.856,
+              "low": 0.851,
+              "high": 0.861
+            },
+            "polynomial_degree": {
+              "estimate": 7.909,
+              "low": 7.86,
+              "high": 7.958
+            },
+            "aic_difference": -6.71,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "ring",
+          "goal": "half_width",
+          "weights": "trained",
+          "median_cost": {
+            "6": 0.0081,
+            "8": 0.0238,
+            "10": 0.101,
+            "12": 0.7708,
+            "14": 1.9597
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              6,
+              8,
+              10,
+              12,
+              14
+            ],
+            "exponential_rate": {
+              "estimate": 0.723,
+              "low": 0.677,
+              "high": 0.766
+            },
+            "polynomial_degree": {
+              "estimate": 6.749,
+              "low": 6.325,
+              "high": 7.161
+            },
+            "aic_difference": -5.06,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "ring",
+          "goal": "label",
+          "weights": "random",
+          "median_cost": {
+            "6": 0.0131,
+            "8": 0.0497,
+            "10": 0.1852,
+            "12": 1.4222,
+            "14": 12.8297
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              6,
+              8,
+              10,
+              12,
+              14
+            ],
+            "exponential_rate": {
+              "estimate": 0.856,
+              "low": 0.851,
+              "high": 0.861
+            },
+            "polynomial_degree": {
+              "estimate": 7.909,
+              "low": 7.86,
+              "high": 7.958
+            },
+            "aic_difference": -6.71,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "ring",
+          "goal": "label",
+          "weights": "trained",
+          "median_cost": {
+            "6": 0.0047,
+            "8": 0.0198,
+            "10": 0.0786,
+            "12": 0.2944,
+            "14": 0.9261
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              6,
+              8,
+              10,
+              12,
+              14
+            ],
+            "exponential_rate": {
+              "estimate": 0.663,
+              "low": 0.558,
+              "high": 0.749
+            },
+            "polynomial_degree": {
+              "estimate": 6.244,
+              "low": 5.292,
+              "high": 7.063
+            },
+            "aic_difference": -7.46,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "varying",
+          "goal": "half_width",
+          "weights": "random",
+          "median_cost": {
+            "6": 0.0145,
+            "8": 0.062,
+            "10": 0.42,
+            "12": 4.2271
+          },
+          "censored_sizes": [
+            14
+          ],
+          "growth": {
+            "sizes": [
+              6,
+              8,
+              10,
+              12
+            ],
+            "exponential_rate": {
+              "estimate": 0.947,
+              "low": 0.941,
+              "high": 0.953
+            },
+            "polynomial_degree": {
+              "estimate": 8.053,
+              "low": 7.999,
+              "high": 8.109
+            },
+            "aic_difference": -5.56,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "varying",
+          "goal": "half_width",
+          "weights": "trained",
+          "median_cost": {
+            "6": 0.0085,
+            "8": 0.0299,
+            "10": 0.181,
+            "12": 3.0514,
+            "14": 29.4224
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              6,
+              8,
+              10,
+              12,
+              14
+            ],
+            "exponential_rate": {
+              "estimate": 1.046,
+              "low": 0.994,
+              "high": 1.139
+            },
+            "polynomial_degree": {
+              "estimate": 9.65,
+              "low": 9.099,
+              "high": 10.614
+            },
+            "aic_difference": -6.15,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "varying",
+          "goal": "label",
+          "weights": "random",
+          "median_cost": {
+            "6": 0.0145,
+            "8": 0.062,
+            "10": 0.42,
+            "12": 4.2271
+          },
+          "censored_sizes": [
+            14
+          ],
+          "growth": {
+            "sizes": [
+              6,
+              8,
+              10,
+              12
+            ],
+            "exponential_rate": {
+              "estimate": 0.947,
+              "low": 0.941,
+              "high": 0.953
+            },
+            "polynomial_degree": {
+              "estimate": 8.053,
+              "low": 7.999,
+              "high": 8.109
+            },
+            "aic_difference": -5.56,
+            "preferred": "exponential"
+          }
+        },
+        {
+          "topology": "varying",
+          "goal": "label",
+          "weights": "trained",
+          "median_cost": {
+            "6": 0.0072,
+            "8": 0.0158,
+            "10": 0.1511,
+            "12": 1.9883,
+            "14": 27.5264
+          },
+          "censored_sizes": [],
+          "growth": {
+            "sizes": [
+              6,
+              8,
+              10,
+              12,
+              14
+            ],
+            "exponential_rate": {
+              "estimate": 1.067,
+              "low": 0.987,
+              "high": 1.162
+            },
+            "polynomial_degree": {
+              "estimate": 9.798,
+              "low": 8.98,
+              "high": 10.774
+            },
+            "aic_difference": -5.29,
+            "preferred": "exponential"
+          }
+        }
+      ]
+    },
+    "E2": {
+      "shapes": [
+        {
+          "topology": "ring",
+          "depth": 6,
+          "qubits": 12,
+          "state_only": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.024,
+            "tightest_median": 1e-08,
+            "tightest_seconds": 0.02
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 0.535,
+            "tightest_seconds": 0.01
+          },
+          "meet_in_the_middle": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.025,
+            "tightest_median": 0.000435,
+            "tightest_seconds": 0.04
+          },
+          "product": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.011,
+            "tightest_median": 6.56e-08,
+            "tightest_seconds": 0.13
+          },
+          "absolute_sum": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.015,
+            "tightest_median": 6.88e-08,
+            "tightest_seconds": 0.12
+          }
+        },
+        {
+          "topology": "ring",
+          "depth": 6,
+          "qubits": 16,
+          "state_only": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.294,
+            "tightest_median": 5.6e-05,
+            "tightest_seconds": 0.66
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 5.38,
+            "tightest_seconds": 0.12
+          },
+          "meet_in_the_middle": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.228,
+            "tightest_median": 0.0153,
+            "tightest_seconds": 0.27
+          },
+          "product": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.188,
+            "tightest_median": 4.69e-05,
+            "tightest_seconds": 0.95
+          },
+          "absolute_sum": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.424,
+            "tightest_median": 7.14e-05,
+            "tightest_seconds": 0.89
+          }
+        },
+        {
+          "topology": "ring",
+          "depth": 6,
+          "qubits": 20,
+          "state_only": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 1.052,
+            "tightest_median": 0.000235,
+            "tightest_seconds": 3.6
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 5.43,
+            "tightest_seconds": 0.11
+          },
+          "meet_in_the_middle": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.279,
+            "tightest_median": 0.0123,
+            "tightest_seconds": 0.41
+          },
+          "product": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.323,
+            "tightest_median": 2.06e-05,
+            "tightest_seconds": 1.41
+          },
+          "absolute_sum": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.465,
+            "tightest_median": 3.47e-05,
+            "tightest_seconds": 1.27
+          }
+        },
+        {
+          "topology": "ring",
+          "depth": 6,
+          "qubits": 24,
+          "state_only": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 1.665,
+            "tightest_median": 9.25e-05,
+            "tightest_seconds": 6.85
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 6.16,
+            "tightest_seconds": 0.11
+          },
+          "meet_in_the_middle": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.161,
+            "tightest_median": 0.0081,
+            "tightest_seconds": 0.56
+          },
+          "product": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.63,
+            "tightest_median": 3.82e-06,
+            "tightest_seconds": 1.64
+          },
+          "absolute_sum": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.606,
+            "tightest_median": 6.68e-06,
+            "tightest_seconds": 1.56
+          }
+        },
+        {
+          "topology": "ring",
+          "depth": 10,
+          "qubits": 12,
+          "state_only": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.053,
+            "tightest_median": 1e-08,
+            "tightest_seconds": 0.05
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 6.75,
+            "tightest_seconds": 0.06
+          },
+          "meet_in_the_middle": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.073,
+            "tightest_median": 0.00281,
+            "tightest_seconds": 0.19
+          },
+          "product": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.533,
+            "tightest_median": 3.65e-05,
+            "tightest_seconds": 4.29
+          },
+          "absolute_sum": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.519,
+            "tightest_median": 7.7e-05,
+            "tightest_seconds": 4.17
+          }
+        },
+        {
+          "topology": "ring",
+          "depth": 10,
+          "qubits": 16,
+          "state_only": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.982,
+            "tightest_median": 0.000621,
+            "tightest_seconds": 1.63
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 21.2,
+            "tightest_seconds": 0.01
+          },
+          "meet_in_the_middle": {
+            "reached": 3,
+            "of": 4,
+            "median_seconds": 1.361,
+            "tightest_median": 0.0764,
+            "tightest_seconds": 0.93
+          },
+          "product": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 29.089,
+            "tightest_median": 0.00909,
+            "tightest_seconds": 29.09
+          },
+          "absolute_sum": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 27.915,
+            "tightest_median": 0.0219,
+            "tightest_seconds": 27.92
+          }
+        },
+        {
+          "topology": "ring",
+          "depth": 10,
+          "qubits": 20,
+          "state_only": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 2.583,
+            "tightest_median": 0.00279,
+            "tightest_seconds": 10.34
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 19.0,
+            "tightest_seconds": 0.12
+          },
+          "meet_in_the_middle": {
+            "reached": 3,
+            "of": 4,
+            "median_seconds": 1.037,
+            "tightest_median": 0.0786,
+            "tightest_seconds": 1.04
+          },
+          "product": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 18.453,
+            "tightest_median": 0.0043,
+            "tightest_seconds": 21.09
+          },
+          "absolute_sum": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 18.302,
+            "tightest_median": 0.0091,
+            "tightest_seconds": 19.2
+          }
+        },
+        {
+          "topology": "ring",
+          "depth": 10,
+          "qubits": 24,
+          "state_only": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 20.015,
+            "tightest_median": 0.039,
+            "tightest_seconds": 20.02
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 14.8,
+            "tightest_seconds": 0.05
+          },
+          "meet_in_the_middle": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 0.356,
+            "tightest_seconds": 1.67
+          },
+          "product": {
+            "reached": 3,
+            "of": 4,
+            "median_seconds": 24.796,
+            "tightest_median": 0.0602,
+            "tightest_seconds": 24.8
+          },
+          "absolute_sum": {
+            "reached": 1,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 0.137,
+            "tightest_seconds": 15.44
+          }
+        },
+        {
+          "topology": "varying",
+          "depth": 6,
+          "qubits": 12,
+          "state_only": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.102,
+            "tightest_median": 1e-08,
+            "tightest_seconds": 0.1
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 10.4,
+            "tightest_seconds": 0.0
+          },
+          "meet_in_the_middle": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.218,
+            "tightest_median": 0.00304,
+            "tightest_seconds": 0.61
+          },
+          "product": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.435,
+            "tightest_median": 1.03e-05,
+            "tightest_seconds": 3.04
+          },
+          "absolute_sum": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.369,
+            "tightest_median": 2.28e-05,
+            "tightest_seconds": 3.3
+          }
+        },
+        {
+          "topology": "varying",
+          "depth": 6,
+          "qubits": 16,
+          "state_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 0.714,
+            "tightest_seconds": 4.02
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 17.2,
+            "tightest_seconds": 0.0
+          },
+          "meet_in_the_middle": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 3.55,
+            "tightest_seconds": 4.91
+          },
+          "product": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 0.245,
+            "tightest_seconds": 19.55
+          },
+          "absolute_sum": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 0.586,
+            "tightest_seconds": 16.1
+          }
+        },
+        {
+          "topology": "varying",
+          "depth": 6,
+          "qubits": 20,
+          "state_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 9.89,
+            "tightest_seconds": 46.57
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 23.5,
+            "tightest_seconds": 0.01
+          },
+          "meet_in_the_middle": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 6.84,
+            "tightest_seconds": 6.97
+          },
+          "product": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 1.32,
+            "tightest_seconds": 25.63
+          },
+          "absolute_sum": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 3.4,
+            "tightest_seconds": 21.03
+          }
+        },
+        {
+          "topology": "varying",
+          "depth": 6,
+          "qubits": 24,
+          "state_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 19.4,
+            "tightest_seconds": 53.67
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 21.7,
+            "tightest_seconds": 0.01
+          },
+          "meet_in_the_middle": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 8.95,
+            "tightest_seconds": 6.67
+          },
+          "product": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 4.53,
+            "tightest_seconds": 48.36
+          },
+          "absolute_sum": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 10.9,
+            "tightest_seconds": 43.59
+          }
+        },
+        {
+          "topology": "varying",
+          "depth": 10,
+          "qubits": 12,
+          "state_only": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 0.189,
+            "tightest_median": 1e-08,
+            "tightest_seconds": 0.19
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 8.79,
+            "tightest_seconds": 0.0
+          },
+          "meet_in_the_middle": {
+            "reached": 1,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 0.169,
+            "tightest_seconds": 0.69
+          },
+          "product": {
+            "reached": 4,
+            "of": 4,
+            "median_seconds": 10.781,
+            "tightest_median": 0.0294,
+            "tightest_seconds": 10.78
+          },
+          "absolute_sum": {
+            "reached": 2,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 0.0687,
+            "tightest_seconds": 10.41
+          }
+        },
+        {
+          "topology": "varying",
+          "depth": 10,
+          "qubits": 16,
+          "state_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 1.67,
+            "tightest_seconds": 7.94
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 32.5,
+            "tightest_seconds": 0.01
+          },
+          "meet_in_the_middle": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 17.2,
+            "tightest_seconds": 14.57
+          },
+          "product": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 17.1,
+            "tightest_seconds": 13.94
+          },
+          "absolute_sum": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 17.4,
+            "tightest_seconds": 3.6
+          }
+        },
+        {
+          "topology": "varying",
+          "depth": 10,
+          "qubits": 20,
+          "state_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 19.5,
+            "tightest_seconds": 92.81
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 39.7,
+            "tightest_seconds": 0.01
+          },
+          "meet_in_the_middle": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 25.3,
+            "tightest_seconds": 0.07
+          },
+          "product": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 24.7,
+            "tightest_seconds": 0.07
+          },
+          "absolute_sum": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 25.3,
+            "tightest_seconds": 0.06
+          }
+        },
+        {
+          "topology": "varying",
+          "depth": 10,
+          "qubits": 24,
+          "state_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 27.3,
+            "tightest_seconds": 0.09
+          },
+          "operator_only": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 56.5,
+            "tightest_seconds": 0.02
+          },
+          "meet_in_the_middle": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 27.3,
+            "tightest_seconds": 0.1
+          },
+          "product": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 27.3,
+            "tightest_seconds": 0.1
+          },
+          "absolute_sum": {
+            "reached": 0,
+            "of": 4,
+            "median_seconds": null,
+            "tightest_median": 27.3,
+            "tightest_seconds": 0.09
+          }
+        }
+      ],
+      "hypothesis_1": {
+        "both_reached": 0,
+        "product_only": 0,
+        "neither": 16,
+        "speedup": null
+      },
+      "median_slack": 2365.3
+    },
+    "E9": {
+      "0.125": {
+        "lowest_accuracy": 0.8833,
+        "highest_accuracy": 1.0,
+        "mean_accuracy": 0.9456,
+        "mean_overlap": 0.7582
+      },
+      "0.25": {
+        "lowest_accuracy": 0.8967,
+        "highest_accuracy": 1.0,
+        "mean_accuracy": 0.9448,
+        "mean_overlap": 0.1526
+      },
+      "0.5": {
+        "lowest_accuracy": 0.5833,
+        "highest_accuracy": 0.8867,
+        "mean_accuracy": 0.7753,
+        "mean_overlap": 0.0065
+      },
+      "1": {
+        "lowest_accuracy": 0.4907,
+        "highest_accuracy": 0.5633,
+        "mean_accuracy": 0.5186,
+        "mean_overlap": 0.0027
+      }
+    }
+  }
+}
